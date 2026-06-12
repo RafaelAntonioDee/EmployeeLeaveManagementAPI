@@ -13,13 +13,13 @@
 
   <ItemGroup>
     <Reference Include="EmpLeaveManagementAppModel">
-      <HintPath>..\EmpLeaveManagement\EmpLeaveManagementAppService\bin\Debug\net8.0\EmpLeaveManagementAppModel.dll</HintPath>
+      <HintPath>..\..\..\EmpLeaveManagement\EmpLeaveManagementAppService\bin\Debug\net8.0\EmpLeaveManagementAppModel.dll</HintPath>
     </Reference>
     <Reference Include="EmpLeaveManagementAppService">
-      <HintPath>..\EmpLeaveManagement\EmpLeaveManagementAppService\bin\Debug\net8.0\EmpLeaveManagementAppService.dll</HintPath>
+      <HintPath>..\..\..\EmpLeaveManagement\EmpLeaveManagementAppService\bin\Debug\net8.0\EmpLeaveManagementAppService.dll</HintPath>
     </Reference>
     <Reference Include="EmpLeaveManagementDataService">
-      <HintPath>..\EmpLeaveManagement\EmpLeaveManagementAppService\bin\Debug\net8.0\EmpLeaveManagementDataService.dll</HintPath>
+      <HintPath>..\..\..\EmpLeaveManagement\EmpLeaveManagementAppService\bin\Debug\net8.0\EmpLeaveManagementDataService.dll</HintPath>
     </Reference>
   </ItemGroup>
 
