@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.1" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="EmpLeaveManagementAppModel">
+      <HintPath>..\EmpLeaveManagement\EmpLeaveManagementAppService\bin\Debug\net8.0\EmpLeaveManagementAppModel.dll</HintPath>
+    </Reference>
+    <Reference Include="EmpLeaveManagementAppService">
+      <HintPath>..\EmpLeaveManagement\EmpLeaveManagementAppService\bin\Debug\net8.0\EmpLeaveManagementAppService.dll</HintPath>
+    </Reference>
+    <Reference Include="EmpLeaveManagementDataService">
+      <HintPath>..\EmpLeaveManagement\EmpLeaveManagementAppService\bin\Debug\net8.0\EmpLeaveManagementDataService.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
